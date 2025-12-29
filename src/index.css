@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+input.form-control {
+  background-color: transparent;   
+  border: none;                    
+  box-shadow: none;  
+  outline: none;
+  border-bottom: 1px solid #030327 !important;            
+    border-radius: 0;   
+
+}
+
+input.form-control:focus {
+  background-color: transparent;  
+  border: none;                   
+  box-shadow: none;                
+  outline: none;  
+   border-bottom: 2px solid #030327;            
+    border-radius: 0;           
+           }           
+.login-gradient{
+  background: linear-gradient(90deg, #030327, #6610f2); /* من أزرق لبنفسجي */
+  -webkit-background-clip: text;  /* يخلي التدرج على النص بس */
+  -webkit-text-fill-color: transparent; /* يخلي لون النص شفاف عشان يبين التدرج */
+  font-size: 2.5rem;              /* حجم الخط */
+  font-weight: bold;              /* يخلي النص عريض */  
+
+}
+           .btn-gradient {
+  background: linear-gradient(90deg, #030327, #6610f2); /* من أزرق لبنفسجي */
+  color: #ffff !important;              /* لون النص أبيض */
+  border: none;             /* يشيل البوردر */
+  font-weight: bold;        /* يخلي النص عريض */
+  transition: 0.3s ease;    /* حركة ناعمة عند الـ hover */
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(90deg, #6610f2, #030327); /* يعكس التدرج عند الـ hover */
+}
+
+
+.navbar{
+    background: linear-gradient(to right, #181820, #3c3d41);
+}
+input::placeholder {
+  color: white !important;   /* اللون الرمادي */
+  font-style: italic; /* يخلي النص مائل */
+}
+
+.btn-dark .fa-arrow-left{
+  opacity: 0 !important;              /* مخفي */
+  transition: opacity 0.3s ease; /* حركة سلسة */
+}
+
+.btn-dark:hover .fa-arrow-left{
+  opacity: 1 !important;              /* يظهر عند hover */
+}
+
+
